@@ -1,0 +1,8 @@
+node_modules/
+.wwebjs_auth/
+.wwebjs_cache/
+__MACOSX/
+.env
+.env.*
+*.log
+npm-debug.log*
